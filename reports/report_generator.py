@@ -79,6 +79,10 @@ class GenerateReport:
             <!DOCTYPE html>
             <html>
             <head>
+             <!-- nofollow, notranslate -->
+             <meta name="robots" content="noindex, nofollow">
+             <meta name="googlebot" content="noindex, nofollow">
+             <meta name="google" content="notranslate" />
                 <style>
                     /* Global styles for consistent formatting */
                     body {{
